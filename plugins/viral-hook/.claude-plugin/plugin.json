@@ -1,0 +1,9 @@
+{
+  "name": "viral-hook",
+  "version": "1.0.0",
+  "description": "Score and rewrite the first 3 seconds of any short-form video script against a data-backed 5-type hook taxonomy.",
+  "author": {
+    "name": "Ghostship Lab"
+  },
+  "homepage": "https://www.youtube.com/@ghostshiplab"
+}
